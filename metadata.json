@@ -1,0 +1,6 @@
+{
+  "name": "Bettani Weather",
+  "description": "A weather forecast app featuring real-time weather, hourly & 7-day predictions, interactive location search, and atmospheric metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
